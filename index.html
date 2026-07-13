@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lavande Élégance Café</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@1,600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">Lavande Élégance</div>
+    <div class="nav-buttons">
+        <button onclick="openReservation()">Reserve</button>
+        <button onclick="contact()">Contact</button>
+        <button onclick="emailCafe()">Email</button>
+    </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+    <div class="overlay">
+        <h1>Lavande Élégance</h1>
+        <p>Luxury French Café Experience</p>
+    </div>
+</header>
+
+<!-- MENU -->
+<section class="menu glass">
+
+    <div class="menu-section">
+        <h2>Starters</h2>
+        <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe">
+        <ul>
+            <li><span>Butter Garlic Escargot</span><span>₹520</span></li>
+            <li><span>Cheese Stuffed Mushrooms</span><span>₹480</span></li>
+            <li><span>French Onion Soup</span><span>₹420</span></li>
+        </ul>
+    </div>
+
+    <div class="menu-section">
+        <h2>Main Course</h2>
+        <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092">
+        <ul>
+            <li><span>Chicken in Red Wine Sauce</span><span>₹780</span></li>
+            <li><span>Classic Beef Stew</span><span>₹850</span></li>
+            <li><span>Creamy Mushroom Pasta</span><span>₹690</span></li>
+        </ul>
+    </div>
+
+    <div class="menu-section">
+        <h2>Desserts</h2>
+        <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b">
+        <ul>
+            <li><span>Vanilla Crème Brûlée</span><span>₹460</span></li>
+            <li><span>Chocolate Lava Cake</span><span>₹480</span></li>
+            <li><span>Berry Cheesecake</span><span>₹520</span></li>
+        </ul>
+    </div>
+
+    <div class="menu-section">
+        <h2>Drinks</h2>
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93">
+        <ul>
+            <li><span>Lavender Latte</span><span>₹380</span></li>
+            <li><span>French Hot Chocolate</span><span>₹420</span></li>
+            <li><span>Rose Iced Tea</span><span>₹350</span></li>
+        </ul>
+    </div>
+
+</section>
+
+<!-- RESERVATION POPUP -->
+<div class="reservation-modal" id="reservationModal">
+    <div class="reservation-box glass">
+        <h2>Reserve a Table</h2>
+
+        <label>Select Date</label>
+        <input type="date" id="date">
+
+        <label>Select Time</label>
+        <input type="time" id="time">
+
+        <button onclick="confirmReservation()">Confirm Reservation</button>
+        <button class="close" onclick="closeReservation()">Cancel</button>
+
+        <p id="confirmation"></p>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2025 Lavande Élégance Café • Luxury in Lavender</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
